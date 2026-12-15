@@ -4,7 +4,7 @@
 
 package:
   name: r-httr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 4adf8cea7a24012ec883da1723eaade26c69455e0a3200bdc12f2f9f8515982c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
